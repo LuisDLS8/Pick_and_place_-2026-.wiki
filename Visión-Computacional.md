@@ -1,0 +1,4 @@
+En el presente apartado se documentará cada código dentro del apartado _**1. Visión Computacional**_ que fue utilizado para lograr el propósito general de "Pick and place" del reto, el cuál utiliza funciones "auxiliares" desde el código principal `vision_thingspeak_pi.m` que permite la identificación de la figura, posiciones y ángulos de las piezas y huecos a reconocer para su posterior manejo respecto a sus coordenadas enviadas por el procesamiento de la Raspberry pi 5 y posteriormente manejadas por el robot.
+
+# Código: vision_thingspeak_pi.m
+Comenzando con la primer parte de la documentación tenemos el código `vision_thingspeak_pi.m` el cual funciona como "main" para la función de visión computacional y detección de figuras
